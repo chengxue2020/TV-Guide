@@ -3,8 +3,8 @@
 ============================================================
 Guide Merger v2.0 (curl_cffi Browser Impersonation)
 ============================================================
-当前时间: 2026-12-23 00:11:07 (北京时间)
-当前时间: 2026-12-22 16:11:07 (UTC)
+当前时间: 2026-12-23 05:42:29 (北京时间)
+当前时间: 2026-12-22 21:42:29 (UTC)
 
 ⚠ 未安装 curl_cffi 库，将使用普通 requests
   安装方法: pip install curl-cffi
@@ -1595,10 +1595,10 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
     📝 别名映射: 修改ID=True, 修改DisplayName=True
     ✂️ 跨天拆分: True
     🔗 智能合并: True
-    ✂️ 跨天节目拆分: 406 个
-    🔗 智能合并更新: 43 个节目
+    ✂️ 跨天节目拆分: 393 个
+    🔗 智能合并更新: 29 个节目
     📺 新增频道: 85/85
-    📅 新增节目: 16343/17030
+    📅 新增节目: 16300/16953
    ✅ 处理成功
 
 ------------------------------------------------------------
@@ -1609,16 +1609,16 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
     ✅ requests 下载成功
     🕐 时间范围: 2026-12-16 00:00 到 2026-12-26 00:00 (UTC)
     📊 包含过去 6 天 + 当天 + 未来 3 天
-    📝 自动创建频道定义: "NHK WORLD-JAPAN"
     📝 自动创建频道定义: "ARIRANG TV"
+    📝 自动创建频道定义: "NHK WORLD-JAPAN"
     🕐 时区处理: 未指定时区，保持原XML时区不变
     📝 别名映射: 修改ID=True, 修改DisplayName=True
     ✂️ 跨天拆分: True
     🔗 智能合并: True
-    ✂️ 跨天节目拆分: 108 个
-    🔗 智能合并更新: 402 个节目
+    ✂️ 跨天节目拆分: 100 个
+    🔗 智能合并更新: 350 个节目
     📺 新增频道: 183/183
-    📅 新增节目: 48334/52122
+    📅 新增节目: 46763/49233
    ✅ 处理成功
 
 ------------------------------------------------------------
@@ -1635,9 +1635,9 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
     🔗 智能合并: True
     ✂️ 跨天节目拆分: 836 个
     🔗 智能合并更新: 1445 个节目
-    ⚠ 未找到频道: 江苏体育休闲频道
-    ⚠ 未找到频道: 创世电视 (免费) → 【创世电视】
     ⚠ 未找到频道: Golden 强片台 → 【Golden强片台】
+    ⚠ 未找到频道: 创世电视 (免费) → 【创世电视】
+    ⚠ 未找到频道: 江苏体育休闲频道
     📺 新增频道: 377/380
     📅 新增节目: 27587/36263
    ✅ 处理成功
@@ -1659,7 +1659,7 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
     ⚠ 未找到频道: 1969 → 【CHC影迷电影】
     ⚠ 未找到频道: 65 → 【山西黄河卫视】
     📺 新增频道: 5/7
-    📅 新增节目: 405/410
+    📅 新增节目: 404/409
    ✅ 处理成功
 
 ------------------------------------------------------------
@@ -1667,15 +1667,31 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
    请求频道: 303 个
    需要查找: 301 个
     🌐 开始下载: https://liliu.serv00.net/epg/cn.xml.gz
-    ⚠ requests失败: HTTPSConnectionPool(host='liliu.serv00.net', port=443): Max retries exceeded with url: /epg/cn.xml.gz (Caused by ConnectTimeoutError(<HTTPSConnection(host='liliu.serv00.net', port=443) at 0x7fa667f0c4d0>, 'Connection to liliu.serv00.net timed out. (connect timeout=20)'))
-    🔄 重试 1/3
-    ⚠ requests失败: HTTPSConnectionPool(host='liliu.serv00.net', port=443): Max retries exceeded with url: /epg/cn.xml.gz (Caused by ConnectTimeoutError(<HTTPSConnection(host='liliu.serv00.net', port=443) at 0x7fa6660a1190>, 'Connection to liliu.serv00.net timed out. (connect timeout=20)'))
-    🔄 重试 2/3
-    ⚠ requests失败: HTTPSConnectionPool(host='liliu.serv00.net', port=443): Max retries exceeded with url: /epg/cn.xml.gz (Caused by ConnectTimeoutError(<HTTPSConnection(host='liliu.serv00.net', port=443) at 0x7fa6660f2950>, 'Connection to liliu.serv00.net timed out. (connect timeout=20)'))
-    🔄 重试 3/3
-    ⚠ requests失败: HTTPSConnectionPool(host='liliu.serv00.net', port=443): Max retries exceeded with url: /epg/cn.xml.gz (Caused by ConnectTimeoutError(<HTTPSConnection(host='liliu.serv00.net', port=443) at 0x7fa665ad7c50>, 'Connection to liliu.serv00.net timed out. (connect timeout=20)'))
-    ❌ 下载失败
-   ❌ 下载失败，跳过此源
+    ✅ requests 下载成功
+    🕐 时间范围: 2026-12-16 00:00 到 2026-12-26 00:00 (UTC)
+    📊 包含过去 6 天 + 当天 + 未来 3 天
+    🕐 时区处理: 未指定时区，保持原XML时区不变
+    📝 别名映射: 修改ID=True, 修改DisplayName=True
+    ✂️ 跨天拆分: True
+    🔗 智能合并: True
+    ✂️ 跨天节目拆分: 313 个
+    🔗 智能合并更新: 5 个节目
+    ⚠ 未找到频道: 睛彩中原 → 【河南睛彩中原】
+    ⚠ 未找到频道: 青海综合
+    ⚠ 未找到频道: 4K少儿
+    ⚠ 未找到频道: 4K纪实
+    ⚠ 未找到频道: 重庆移动
+    ⚠ 未找到频道: 生活休闲
+    ⚠ 未找到频道: 电竞天堂
+    ⚠ 未找到频道: 4K视界
+    ⚠ 未找到频道: 新疆少儿
+    ⚠ 未找到频道: 金牌综艺 → 【NewTV金牌综艺】
+    ⚠ 未找到频道: IPTV6+ → 【IPTV-6+】
+    ⚠ 未找到频道: IPTV5+ → 【IPTV-5+】
+    ⚠ 未找到频道: IPTV3+ → 【IPTV-3+】
+    📺 新增频道: 287/300
+    📅 新增节目: 13857/13887
+   ✅ 处理成功
 
 ------------------------------------------------------------
 📡 源 7/13: http://epg.51zmt.top:8000/e2.xml.gz
@@ -1690,9 +1706,9 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
     ✂️ 跨天拆分: True
     🔗 智能合并: True
     ✂️ 跨天节目拆分: 124 个
-    🔗 智能合并更新: 22 个节目
+    🔗 智能合并更新: 20 个节目
     📺 新增频道: 64/64
-    📅 新增节目: 3547/3592
+    📅 新增节目: 3523/3570
    ✅ 处理成功
 
 ------------------------------------------------------------
@@ -1806,24 +1822,24 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
 📝 生成最终XML文件...
 🔤 应用智能排序（按display-name，数字-字母-汉字，不区分大小写）...
 ✅ XML文件: guide.xml
-  大小: 49.13 MB
-  频道数: 1654
-  节目数: 166966
+  大小: 51.21 MB
+  频道数: 1941
+  节目数: 179184
 
 📺 频道排序示例（前10个）:
-    1. 5 StarMAX East (ID: 5 StarMAX East)
-    2. 8TV八度空间 (ID: 8TV八度空间)
-    3. 16 Anni e Incinta (ID: 16 Anni e Incinta)
-    4. 88 Films (ID: 88 Films)
-    5. 88 TV (ID: 88 TV)
-    6. 365BLK (ID: 365BLK)
-    7. 1905App 热血·影院 (ID: 1905App 热血·影院)
-    8. 1905App 环球经典 (ID: 1905App 环球经典)
-    9. A&E East (ID: A&E East)
-   10. ABC Australia(澳大利亚) (ID: ABC Australia(澳大利亚))
+    1. 4K健身 (ID: 4K健身)
+    2. 4K宝贝 (ID: 4K宝贝)
+    3. 4K时尚 (ID: 4K时尚)
+    4. 4K演唱会 (ID: 4K演唱会)
+    5. 4K电影 (ID: 4K电影)
+    6. 4K电视剧 (ID: 4K电视剧)
+    7. 4K美食 (ID: 4K美食)
+    8. 5 StarMAX East (ID: 5 StarMAX East)
+    9. 8TV八度空间 (ID: 8TV八度空间)
+   10. 16 Anni e Incinta (ID: 16 Anni e Incinta)
 
 🗜️ 压缩为GZIP格式...
-  ✅ 压缩完成: 4.63 MB (90.6% 压缩率)
+  ✅ 压缩完成: 4.80 MB (90.6% 压缩率)
   ✅ 压缩率: 90.6%
 
 🧹 清理临时文件...
@@ -1832,10 +1848,10 @@ Guide Merger v2.0 (curl_cffi Browser Impersonation)
 ============================================================
 ✅ EPG合并完成
 ============================================================
-结束时间: 2026-12-23 00:13:22 (北京时间)
-总耗时: 135.30 秒
-成功处理: 11/13 个源
-成功处理: 1654 个频道，166966 条节目
+结束时间: 2026-12-23 05:43:10 (北京时间)
+总耗时: 41.33 秒
+成功处理: 12/13 个源
+成功处理: 1941 个频道，179184 条节目
 输出文件: guide.xml 和 guide.xml.gz
 配置时间范围: 过去 6 天 + 当天 + 未来 3 天
 实际时间范围: 过去 7 天 + 当天 + 未来 4 天
